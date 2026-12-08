@@ -1,8 +1,7 @@
-# Clases de Español
+# Clases de Español (cerrado)
 
-Proyecto independiente (encargos ESP-01 y ESP-02). No forma parte de Gente México.
+Proyecto independiente cerrado el 8-dic-2026. La página publicada solo muestra un aviso de cierre y ya no registra actividad.
 
-- `index.html`: micrositio del alumno, autocontenido, en inglés. Lecciones 1 y 2, examen de colocación, tarea, laboratorio de sonidos y conversación.
-- Sitio publicado con GitHub Pages desde `main`.
-- **Registro de actividad:** el sitio envía eventos (respuestas, puntajes, pasos, tarea; nunca audio) al formulario de Google «Clases de Español · Progreso», que alimenta la hoja «Clases de Español · Progreso (Respuestas)». Configuración en `LOG_CONFIG` dentro de `index.html`.
-- **Asignar la siguiente lección:** cambiar `ASSIGNED` y `HOMEWORK` en `index.html`.
+- **Código completo del micrositio:** rama `archivo-final` (lecciones 1 y 2, examen de colocación, warm-up, repaso por clase, juegos visuales, registro).
+- **Plan y bitácora de reportes:** `PLAN.md`.
+- **Para reactivar:** restaurar `index.html` desde `archivo-final`.
